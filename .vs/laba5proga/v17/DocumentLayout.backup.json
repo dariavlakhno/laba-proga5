@@ -1,0 +1,101 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|c:\\users\\lenovo\\desktop\\labaproga\\laba5proga\\laba5proga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|solutionrelative:laba5proga\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|solutionrelative:laba5proga\\interface1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|solutionrelative:laba5proga\\strategy.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\observer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|solutionrelative:laba5proga\\observer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\chainofrespons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2C3CBCD8-2526-41D2-B369-604732548EB9}|laba5proga\\laba5proga.csproj|solutionrelative:laba5proga\\chainofrespons.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Chainofrespons.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Chainofrespons.cs",
+              "RelativeDocumentMoniker": "laba5proga\\Chainofrespons.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Chainofrespons.cs",
+              "RelativeToolTip": "laba5proga\\Chainofrespons.cs",
+              "ViewState": "AgIAAG8AAAAAAAAAAAAmwH4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:27:32.852Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Observer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Observer.cs",
+              "RelativeDocumentMoniker": "laba5proga\\Observer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Observer.cs",
+              "RelativeToolTip": "laba5proga\\Observer.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAIgAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:26:19.301Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Strategy.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Strategy.cs",
+              "RelativeDocumentMoniker": "laba5proga\\Strategy.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Strategy.cs",
+              "RelativeToolTip": "laba5proga\\Strategy.cs",
+              "ViewState": "AgIAAFkAAAAAAAAAAAAYwG0AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:25:11.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Interface1.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Interface1.cs",
+              "RelativeDocumentMoniker": "laba5proga\\Interface1.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Interface1.cs",
+              "RelativeToolTip": "laba5proga\\Interface1.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAgwCAAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:14:10.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Program.cs",
+              "RelativeDocumentMoniker": "laba5proga\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\labaproga\\laba5proga\\laba5proga\\Program.cs",
+              "RelativeToolTip": "laba5proga\\Program.cs",
+              "ViewState": "AgIAAGcAAAAAAAAAAAAuwG8AAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-02T19:12:28.707Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
